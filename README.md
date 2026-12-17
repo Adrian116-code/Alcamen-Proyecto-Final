@@ -1,4 +1,4 @@
-🚀 Instalación y Configuración
+Instalación y Configuración
 Requisitos Previos
 Tener instalado Android Studio.
 
@@ -28,7 +28,7 @@ Selecciona tu emulador o dispositivo físico en la barra de herramientas superio
 
 Haz clic en el botón de Run (Shift + F10).
 
-🧪 Generación del APK
+Generación del APK
 Si deseas compilar la aplicación para generar un paquete ejecutable (APK) de pruebas:
 
 Ve al menú superior en Android Studio: Build > Build Bundle(s) / APK(s) > Build APK(s).
@@ -37,5 +37,5 @@ Una vez completado el proceso, la ruta por defecto del ejecutable generado estar
 
 app/build/outputs/apk/debug/app-debug.apk
 
-👨‍💻 Autor
+Autor
 Adrian - Adrian116-code
